@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Lover</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<!-- ================= OFFERS SECTION ================= -->
+<section id="offers">
+  <div class="container">
+
+    <div class="title">
+      <h2>Our Special Offers</h2>
+      <p>More than 25+ years of experience</p>
+    </div>
+
+    <div class="offers-items-wrapper">
+      <div class="offers-items">
+
+        <!-- Slide 1 -->
+        <div class="offer-item">
+          <img src="photo4 (2).jpg" alt="">
+          <div>
+            <h3>Quattro Pasta</h3>
+            <p>Description here...</p>
+            <p><del>$55</del> <span>$18</span></p>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="offer-item">
+          <img src="PUT-YOUR-IMAGE-HERE (offer2.png)" alt="">
+          <div>
+            <h3>Vegetarian Pasta</h3>
+            <p>Description here...</p>
+            <p><del>$55</del> <span>$18</span></p>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="offer-item">
+          <img src="photo17.jpg" alt="">
+          <div>
+            <h3>Gluten-Free Pasta</h3>
+            <p>Description here...</p>
+            <p><del>$55</del> <span>$18</span></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+
+  </div>
+</section>
+
+<!-- ================= MENU SECTION ================= -->
+<section id="menu">
+  <div class="container">
+
+    <div class="title">
+      <h2>Our Special Menu</h2>
+      <p>Order two and get third for free</p>
+    </div>
+
+    <div class="menu-items">
+
+      <div class="menu-items-left" id="leftMenu"></div>
+      <div class="menu-items-right" id="rightMenu"></div>
+
+    </div>
+
+    <button class="btn">
+      <a href="#">Explore Full Menu</a>
+    </button>
+
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery">
+  <div class="container">
+    <h2>Food Gallery</h2>
+
+    <div class="img-gallery">
+      <img src="photo22.jpg">
+      <img src="photo23.jpg">
+      <img src="photo24.jpg">
+      <img src="photo25.jpg">
+      <img src="photo26.jpg">
+      <img src="photo27.jpg">
+    </div>
+  </div>
+</section>
+
+<!-- Popup -->
+<div id="boxContainer">
+  <div id="boxItem">
+    <i id="prevImg" class="fa-solid fa-circle-left"></i>
+    <i id="close" class="fa-solid fa-circle-xmark"></i>
+    <i id="nextImg" class="fa-solid fa-circle-right"></i>
+  </div>
+</div>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-content">
+
+      <div class="contact-info">
+        <h3>ADDRESS</h3>
+        <p>Mansoura - Egypt</p>
+      </div>
+
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Name">
+        <div id="name-error"></div>
+
+        <input type="email" id="email" placeholder="Email">
+        <div id="email-error"></div>
+
+        <textarea id="message" placeholder="Message"></textarea>
+        <div id="message-error"></div>
+
+        <button type="submit">Send</button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

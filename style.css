@@ -1,0 +1,104 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+/* ===== OFFERS ===== */
+#offers {
+  background: url("PUT-BACKGROUND-IMAGE-HERE") center/cover;
+  padding: 50px 0;
+  text-align: center;
+  position: relative;
+  color: white;
+}
+
+.offers-items-wrapper {
+  overflow: hidden;
+}
+
+.offers-items {
+  display: flex;
+  transition: 0.5s;
+}
+
+.offer-item {
+  min-width: 100%;
+}
+
+.offer-item img {
+  width: 200px;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  background: black;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* ===== MENU ===== */
+#menu {
+  background: #f4f4f4;
+  padding: 40px;
+}
+
+.menu-items {
+  display: flex;
+}
+
+.menu-item {
+  display: flex;
+  margin: 20px;
+}
+
+.menu-item img {
+  width: 80px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* ===== GALLERY ===== */
+.img-gallery img {
+  width: 200px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+/* POPUP */
+#boxContainer {
+  display: none;
+  position: fixed;
+  top:0;left:0;
+  width:100%;height:100%;
+  background: rgba(0,0,0,0.8);
+  justify-content:center;
+  align-items:center;
+}
+
+#boxItem {
+  width:60%;
+  height:60%;
+  background-size: cover;
+}
+
+/* ===== CONTACT ===== */
+#contact {
+  padding: 40px;
+}
+
+form input, textarea {
+  width:100%;
+  margin:10px 0;
+  padding:10px;
+}
